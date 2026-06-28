@@ -1,6 +1,6 @@
-# [Project name]
+# Moravs Patisserie
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+An ultra-premium, Awwwards-level interactive website for Moravs Patisserie — a luxury eggless dessert studio in HSR Layout, Bangalore.
 
 ## Run & Operate
 

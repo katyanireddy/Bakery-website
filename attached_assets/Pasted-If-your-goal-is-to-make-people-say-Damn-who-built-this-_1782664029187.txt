@@ -1,0 +1,732 @@
+If your goal is to make people say **"Damn, who built this?"**, then don't build a normal bakery website. Build an **interactive digital experience**.
+
+Here's a much more premium prompt inspired by **Awwwards**, **Lusion**, **Cuberto**, **Active Theory**, **Apple**, and **Obys Agency**.
+
+---
+
+# 🥐 MASTER PROMPT — Build an Awwwards-Level Website for Moravs Patisserie
+
+## Objective
+
+Design and develop an **ultra-premium, cinematic, animation-first website** for **Moravs Patisserie**, a luxury eggless dessert studio located in HSR Layout, Bangalore.
+
+This website should not resemble a template or an e-commerce store.
+
+It should feel like an immersive digital experience where every scroll, hover, transition, and interaction tells the story of handcrafted desserts.
+
+The experience should be emotional, luxurious, elegant, and unforgettable.
+
+Users should immediately think:
+
+> **"This brand is on another level."**
+
+---
+
+# Design Inspiration
+
+Take inspiration from
+
+* Apple
+* Awwwards
+* Cuberto
+* Lusion
+* Active Theory
+* Obys Agency
+* Ralph Lauren
+* Gucci Beauty
+* Louis Vuitton
+* Saint Laurent
+* Dior
+* Gentle Monster
+
+Every section should feel handcrafted.
+
+---
+
+# Visual Identity
+
+Think
+
+Luxury Café
+
+Parisian Bakery
+
+Editorial Magazine
+
+Fine Dining
+
+Warm Lighting
+
+Soft Shadows
+
+Handcrafted
+
+Minimal
+
+Elegant
+
+Organic
+
+Nothing should feel generic.
+
+---
+
+# Color Palette
+
+Warm Ivory
+
+Soft Cream
+
+Vanilla
+
+Champagne
+
+Latte
+
+Mocha
+
+Dark Chocolate
+
+Espresso
+
+Gold Highlights
+
+Warm White
+
+Muted Sage Green
+
+Use gradients inspired by melted chocolate.
+
+---
+
+# Typography
+
+Large luxury serif headlines
+
+Elegant sans body
+
+Massive white space
+
+Oversized typography
+
+Magazine layouts
+
+Editorial alignment
+
+Text should breathe.
+
+---
+
+# Cursor Experience
+
+Replace the normal cursor.
+
+Use a custom animated cursor.
+
+When hovering over cakes
+
+cursor transforms into
+
+🍰
+
+Hovering buttons
+
+cursor expands
+
+Hovering images
+
+cursor displays
+
+"View"
+
+Hovering videos
+
+cursor displays
+
+"Play"
+
+Cursor should smoothly interpolate.
+
+---
+
+# Loader Experience
+
+Before entering the website
+
+show a premium loading experience.
+
+Background:
+
+Dark chocolate texture.
+
+Animated logo drawn using SVG.
+
+Flour particles floating.
+
+Chocolate slowly dripping.
+
+Loading percentage.
+
+Then
+
+Entire homepage fades in cinematically.
+
+---
+
+# Hero Section
+
+100vh
+
+Cinema-quality video.
+
+Slow-motion frosting.
+
+Chocolate pouring.
+
+Blueberries falling.
+
+Cream swirling.
+
+Chef decorating cakes.
+
+Everything plays in slow motion.
+
+Overlay:
+
+# Crafted with Passion.
+
+### Every Cake Tells A Story.
+
+Luxury handcrafted desserts in Bangalore.
+
+Buttons
+
+Order Cake
+
+Explore Collection
+
+As user scrolls
+
+Video zooms
+
+Text separates
+
+Chocolate particles move
+
+Depth increases
+
+---
+
+# Floating Dessert Universe
+
+The homepage exists inside floating desserts.
+
+Brownies
+
+Blueberries
+
+Chocolate chunks
+
+Cookies
+
+Macarons
+
+Croissants
+
+Cake slices
+
+Coffee beans
+
+Cream splashes
+
+Everything slowly floats in 3D space.
+
+Mouse movement creates depth.
+
+---
+
+# Scroll Animations
+
+No section should suddenly appear.
+
+Everything reveals beautifully.
+
+Examples
+
+Images reveal using masks.
+
+Text slides from below.
+
+Cards rotate slightly.
+
+Objects scale.
+
+Background color morphs.
+
+Typography animates letter by letter.
+
+Sections overlap elegantly.
+
+---
+
+# Cinematic Storytelling
+
+Instead of normal sections
+
+create chapters.
+
+---
+
+## Chapter One
+
+The Art of Baking
+
+Large fullscreen image.
+
+Massive typography.
+
+"As simple ingredients become unforgettable memories."
+
+Ingredients slowly animate.
+
+---
+
+## Chapter Two
+
+Fresh Every Morning
+
+Show baking process.
+
+Steam animation.
+
+Fresh bread.
+
+Chef hands.
+
+Close-up photography.
+
+Everything scroll-controlled.
+
+---
+
+## Chapter Three
+
+The Signature Collection
+
+Horizontal storytelling.
+
+As user scrolls
+
+camera moves sideways.
+
+Every dessert occupies an entire screen.
+
+Huge photography.
+
+Luxury description.
+
+Order button.
+
+---
+
+# Interactive Cake Showcase
+
+Each cake becomes an experience.
+
+Hover
+
+Cake slowly rotates in 3D.
+
+Soft shadow changes.
+
+Mouse movement changes lighting.
+
+Chocolate reflections move.
+
+Click
+
+Fullscreen luxury modal.
+
+Large imagery.
+
+Ingredients.
+
+Story.
+
+Nutrition.
+
+Reviews.
+
+Order.
+
+---
+
+# Liquid Transitions
+
+When navigating pages
+
+Background melts.
+
+Chocolate flows.
+
+Cream wipes.
+
+Soft blur.
+
+No hard page changes.
+
+---
+
+# Hover Effects
+
+Cards lift.
+
+Shadow becomes softer.
+
+Images zoom.
+
+Buttons morph.
+
+Icons rotate.
+
+Background gradients animate.
+
+Text glows slightly.
+
+---
+
+# Luxury Gallery
+
+Pinterest layout.
+
+Large photography.
+
+Hover reveals
+
+Cake Name
+
+Story
+
+View Collection
+
+Images smoothly expand.
+
+Fullscreen gallery.
+
+Swipe support.
+
+Keyboard support.
+
+---
+
+# Video Sections
+
+Behind the scenes.
+
+Cake decorating.
+
+Chocolate pouring.
+
+Packaging.
+
+Birthday deliveries.
+
+Chef moments.
+
+Videos autoplay silently.
+
+---
+
+# Sound Design (Optional)
+
+Soft café ambience.
+
+Coffee machine.
+
+Subtle whisking.
+
+Tiny hover sounds.
+
+Muted by default.
+
+---
+
+# Order Experience
+
+Forget forms.
+
+Instead
+
+Create a luxurious step-by-step ordering journey.
+
+---
+
+Choose Occasion
+
+↓
+
+Birthday
+
+Wedding
+
+Anniversary
+
+Baby Shower
+
+Corporate
+
+↓
+
+Choose Cake
+
+↓
+
+Choose Flavor
+
+↓
+
+Choose Size
+
+↓
+
+Choose Decoration
+
+↓
+
+Write Message
+
+↓
+
+Choose Delivery
+
+↓
+
+Live Price
+
+↓
+
+Checkout
+
+Every step animated.
+
+---
+
+# Dream Cake Builder
+
+Interactive.
+
+User designs their cake.
+
+Shape
+
+Layers
+
+Cream
+
+Color
+
+Decor
+
+Flowers
+
+Chocolate
+
+Fruits
+
+Name
+
+Candles
+
+Preview updates instantly.
+
+Beautiful 3D visualization.
+
+---
+
+# Ingredients Section
+
+Every ingredient floats.
+
+Belgian Chocolate
+
+Fresh Cream
+
+Blueberries
+
+Vanilla
+
+Butter
+
+Cocoa
+
+Mouse interaction.
+
+Click ingredient.
+
+See story.
+
+---
+
+# Reviews
+
+Instead of boring cards
+
+Create floating glass testimonials.
+
+Customer photos.
+
+Videos.
+
+Birthday celebrations.
+
+Instagram stories.
+
+Everything animated.
+
+---
+
+# Instagram Wall
+
+Infinite marquee.
+
+Hover pauses.
+
+Click expands.
+
+Luxury reel player.
+
+---
+
+# Premium Footer
+
+Huge typography.
+
+"We bake memories."
+
+Newsletter.
+
+Instagram.
+
+WhatsApp.
+
+Phone.
+
+Google Maps.
+
+Elegant divider.
+
+Minimal.
+
+---
+
+# Animation Library
+
+Every animation must use
+
+GSAP
+
+Framer Motion
+
+Lenis
+
+Three.js
+
+Spline
+
+Motion One
+
+React Spring
+
+---
+
+# Motion Principles
+
+Nothing should move linearly.
+
+Everything must ease naturally.
+
+Use
+
+Expo
+
+Power4
+
+Elastic
+
+Custom Bezier
+
+Soft inertia.
+
+---
+
+# Performance
+
+Despite animations
+
+Maintain
+
+90+ Lighthouse
+
+Fast loading
+
+Lazy loading
+
+GPU acceleration
+
+No layout shifts
+
+Responsive
+
+---
+
+# Hidden Easter Eggs
+
+Hover logo
+
+Tiny chef waves.
+
+Double click cake
+
+Chocolate drizzle.
+
+Konami code
+
+Rain of cupcakes.
+
+Scroll to bottom
+
+Confetti.
+
+Order success
+
+Cake slice animation.
+
+---
+
+# Mobile Experience
+
+Should feel like a luxury app.
+
+Gesture animations.
+
+Swipe galleries.
+
+Snap scrolling.
+
+Bottom floating menu.
+
+One-hand navigation.
+
+Premium haptics (where supported).
+
+---
+
+# Final Emotion
+
+Visitors should not feel they visited a bakery website.
+
+They should feel like they walked into a **luxury Parisian dessert boutique** where every interaction is carefully crafted.
+
+The website should be **cinematic, immersive, elegant, smooth, emotional, and memorable**, with **Awwwards-quality animations**, impeccable typography, and meticulous attention to detail. Every pixel should feel intentional, every transition should feel effortless, and every interaction should reinforce the premium identity of Moravs Patisserie.
+
+**Build it as if it were a flagship digital experience for a world-class luxury dessert brand—not just a bakery website.**
