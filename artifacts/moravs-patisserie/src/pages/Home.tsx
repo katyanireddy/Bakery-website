@@ -4,7 +4,6 @@ import { AnimatePresence } from 'framer-motion';
 import { Canvas } from '@react-three/fiber';
 
 import { Loader } from '../components/Loader';
-import { Cursor } from '../components/Cursor';
 import { Navbar } from '../components/Navbar';
 import { DessertUniverse } from '../components/DessertUniverse';
 import { WebGLErrorBoundary } from '../components/WebGLErrorBoundary';
@@ -125,7 +124,6 @@ export default function Home() {
 
   return (
     <>
-      <Cursor />
       
       <AnimatePresence mode="wait">
         {loading && <Loader key="loader" onComplete={() => setLoading(false)} />}
