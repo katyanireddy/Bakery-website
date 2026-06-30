@@ -52,15 +52,15 @@ export function ChapterOne() {
           
           <div className="order-2 md:order-1 flex flex-col justify-center">
             <h2 className="mb-12 flex flex-col">
-              <span ref={word1Ref} className="font-serif font-black text-[12vw] md:text-[8vw] leading-none text-[#2C1810]">
+              <span ref={word1Ref} className="font-serif font-black text-[10vw] md:text-[8vw] leading-none text-[#2C1810]">
                 The Art
               </span>
-              <span ref={word2Ref} className="font-serif italic font-black text-[12vw] md:text-[8vw] leading-none text-gold-gradient ml-8 md:ml-16">
+              <span ref={word2Ref} className="font-serif italic font-black text-[10vw] md:text-[8vw] leading-none text-gold-gradient ml-0 md:ml-16">
                 of Baking.
               </span>
             </h2>
 
-            <div ref={textRef} className="max-w-md ml-4 md:ml-12 border-l-2 border-[var(--gold)] pl-8">
+            <div ref={textRef} className="max-w-md ml-0 md:ml-12 border-l-2 border-[var(--gold)] pl-8">
               <p className="font-editorial text-2xl md:text-3xl text-[#4A2C17] italic leading-relaxed mb-6">
                 As simple ingredients become unforgettable memories.
               </p>
@@ -79,8 +79,8 @@ export function ChapterOne() {
                 className="w-full h-full object-cover rounded-t-[200px] rounded-b-3xl shadow-2xl"
               />
               
-              {/* Floating decorative elements */}
-              <div className="absolute -left-12 top-1/4 font-editorial italic text-2xl text-[var(--latte)] -rotate-90 origin-bottom-left">
+              {/* Floating decorative elements — desktop only */}
+              <div className="hidden md:block absolute -left-12 top-1/4 font-editorial italic text-2xl text-[var(--latte)] -rotate-90 origin-bottom-left">
                 Meticulous Craft
               </div>
             </div>

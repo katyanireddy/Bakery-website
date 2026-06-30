@@ -56,26 +56,22 @@ export function Testimonials() {
           What People <span className="italic text-[var(--gold)]">Say</span>
         </h2>
 
-        <div className="relative h-[800px] md:h-[600px] w-full max-w-6xl mx-auto">
+        <div className="flex flex-col gap-6 md:block md:relative md:h-[600px] w-full max-w-6xl mx-auto">
           {testimonials.map((t, i) => {
-            // Scattered positioning
+            // Scattered desktop positioning
             const positions = [
               { top: '0%', left: '0%' },
               { top: '20%', right: '0%' },
               { bottom: '10%', left: '10%' },
               { bottom: '30%', right: '15%' }
             ];
-            
-            const mobilePositions = [
-              { top: `${i * 25}%`, left: '5%' }
-            ];
 
             return (
               <div
                 key={i}
                 ref={el => { cardsRef.current[i] = el; }}
-                className="absolute w-[90%] md:w-[400px] p-8 rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md shadow-2xl"
-                style={typeof window !== 'undefined' && window.innerWidth >= 768 ? positions[i] : mobilePositions[0]}
+                className="relative md:absolute w-full md:w-[400px] p-6 md:p-8 rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md shadow-2xl"
+                style={positions[i]}
               >
                 <div className="flex gap-1 mb-6 text-[var(--gold)]">
                   {[...Array(5)].map((_, j) => <Star key={j} size={16} fill="currentColor" />)}

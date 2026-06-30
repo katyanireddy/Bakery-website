@@ -103,10 +103,10 @@ export function InteractiveShowcase() {
               <img src={selectedCake.img} alt={selectedCake.name} className="w-full h-full object-cover" />
             </div>
             
-            <div className="w-full md:w-1/2 h-1/2 md:h-full p-8 md:p-24 flex flex-col justify-center overflow-y-auto">
-              <h2 className="font-serif text-5xl md:text-7xl font-light text-[#2C1810] mb-8">{selectedCake.name}</h2>
+            <div className="w-full md:w-1/2 h-1/2 md:h-full p-6 md:p-24 flex flex-col justify-center overflow-y-auto">
+              <h2 className="font-serif text-3xl md:text-7xl font-light text-[#2C1810] mb-4 md:mb-8">{selectedCake.name}</h2>
               
-              <p className="font-editorial text-2xl text-[var(--mocha)] italic leading-relaxed mb-12">
+              <p className="font-editorial text-lg md:text-2xl text-[var(--mocha)] italic leading-relaxed mb-6 md:mb-12">
                 "{selectedCake.story}"
               </p>
 

@@ -83,7 +83,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 3.8, duration: 1.2, ease: [0.2, 0.65, 0.3, 0.9] }}
-            className="font-serif italic font-black text-[14vw] md:text-[10vw] text-[var(--cream)]"
+            className="font-serif italic font-black text-[11vw] md:text-[10vw] text-[var(--cream)]"
           >
             Crafted
           </motion.span>
@@ -91,7 +91,7 @@ export function HeroSection() {
             initial={{ opacity: 0, x: 100 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 4.2, duration: 1.2, ease: [0.2, 0.65, 0.3, 0.9] }}
-            className="font-serif italic font-black text-[14vw] md:text-[10vw] text-[var(--cream)] -mt-4 md:-mt-8 ml-12 md:ml-32"
+            className="font-serif italic font-black text-[11vw] md:text-[10vw] text-[var(--cream)] -mt-4 md:-mt-8 ml-3 md:ml-32"
           >
             with Passion.
           </motion.span>

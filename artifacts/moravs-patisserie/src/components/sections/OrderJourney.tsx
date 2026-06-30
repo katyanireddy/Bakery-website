@@ -76,7 +76,7 @@ export function OrderJourney() {
           </div>
         </div>
 
-        <div className="relative min-h-[400px]">
+        <div className="relative min-h-[480px] md:min-h-[400px]">
           <AnimatePresence mode="wait" custom={1}>
             
             {step === 1 && (
@@ -163,7 +163,7 @@ export function OrderJourney() {
             {step === 5 && (
               <motion.div key="step5" variants={slideVariants} initial="enter" animate="center" exit="exit" className="absolute inset-0">
                 <h3 className="font-editorial text-3xl italic text-[#4A2C17] text-center mb-12">Your Creation</h3>
-                <div className="max-w-2xl mx-auto bg-white p-12 rounded-3xl shadow-xl">
+                <div className="max-w-2xl mx-auto bg-white p-6 md:p-12 rounded-3xl shadow-xl">
                   <div className="grid grid-cols-2 gap-y-8 mb-8 border-b border-[#2C1810]/10 pb-8">
                     <div>
                       <div className="font-sans text-xs uppercase tracking-widest text-[#8B6241] mb-2">Occasion</div>

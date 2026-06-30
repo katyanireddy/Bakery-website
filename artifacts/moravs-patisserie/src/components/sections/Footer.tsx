@@ -45,7 +45,7 @@ export function Footer() {
 
       <div className="container mx-auto px-6 md:px-12">
         <div className="text-center mb-24">
-          <h2 className="font-serif italic font-light text-[12vw] md:text-[8vw] leading-none mb-12">
+          <h2 className="font-serif italic font-light text-[9vw] md:text-[8vw] leading-none mb-12">
             We bake memories.
           </h2>
           <div className="w-full h-px bg-gradient-to-r from-transparent via-[var(--gold)] to-transparent opacity-50" />

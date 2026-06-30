@@ -91,7 +91,7 @@ export function ChapterTwo() {
             <path className="steam-path" d="M70,80 Q80,60 70,40 T80,10" fill="none" stroke="var(--gold)" strokeWidth="3" strokeLinecap="round" />
             <path d="M20,80 Q50,100 80,80" fill="none" stroke="var(--latte)" strokeWidth="4" strokeLinecap="round" />
           </svg>
-          <h2 ref={titleRef} className="font-serif italic font-medium text-5xl md:text-[8vw] leading-tight">
+          <h2 ref={titleRef} className="font-serif italic font-medium text-3xl md:text-[8vw] leading-tight">
             Fresh Every Morning
           </h2>
         </div>
